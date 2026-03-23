@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Environment Variables (NEVER commit your API keys!)
+.env
+
+# Database & Vector Store (generated at runtime)
+inventory.db
+faiss_index/
+
+# Logs & Temp files
+*.log
+error.log
+test_agent.py
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
